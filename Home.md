@@ -16,3 +16,8 @@
 
 * https://www.sans.org/reading-room/whitepapers/dns/splunk-detect-dns-tunneling-37022
 * https://zeltser.com/c2-dns-tunneling/
+
+
+## Listening ...
+
+* https://github.com/elastic/examples/tree/master/packetbeat_dns_tunnel_detection
