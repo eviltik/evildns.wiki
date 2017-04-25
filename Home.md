@@ -1,0 +1,18 @@
+### Getting started !
+
+## Tools
+
+* http://code.kryo.se/iodine/
+* https://github.com/iagox86/dnscat2
+* https://room362.com/post/2009/2009310ozymandns-tunneling-ssh-over-dns-html/
+* http://www.hsc.fr/ressources/outils/dns2tcp/
+* http://heyoka.sourceforge.net/
+* http://thomer.com/howtos/nstx.html
+* https://github.com/FedericoCeratto/dnscapy
+* http://www.magictunnel.net/
+* https://github.com/AlexandreFenyo/vpn-over-dns
+
+## Reading
+
+* https://www.sans.org/reading-room/whitepapers/dns/splunk-detect-dns-tunneling-37022
+* https://zeltser.com/c2-dns-tunneling/
