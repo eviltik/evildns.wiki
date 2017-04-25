@@ -17,6 +17,7 @@
 * https://www.sans.org/reading-room/whitepapers/dns/splunk-detect-dns-tunneling-37022
 * https://zeltser.com/c2-dns-tunneling/
 * https://community.infoblox.com/t5/Community-Blog/Analysis-on-Popular-DNS-Tunneling-Tools/ba-p/6270
+* https://www.reddit.com/r/netsec/comments/4aco2v/detect_dns_tunneling_done_by_tools_such_as_iodine/
 
 ## Listening ...
 
