@@ -20,6 +20,7 @@
 * https://community.infoblox.com/t5/Community-Blog/Analysis-on-Popular-DNS-Tunneling-Tools/ba-p/6270
 * https://www.reddit.com/r/netsec/comments/4aco2v/detect_dns_tunneling_done_by_tools_such_as_iodine/
 * https://github.com/thentenaar/simple-dns-sniffer
+* https://packetstormsecurity.com/files/23111/coding-with-the-dns-protocol.txt.html
 
 ## Listening ...
 
