@@ -12,6 +12,7 @@
 * http://www.magictunnel.net/
 * https://github.com/AlexandreFenyo/vpn-over-dns
 * http://romana.now.ie/dnsrend/
+* http://molo.ch
 
 ## Reading
 
